@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kruthik Nitty | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/github-calendar@latest/dist/github-calendar-responsive.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <div class="logo">KN</div>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+          ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#github">GitHub</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#resume-section">Resume</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero container">
+        <div class="hero-text">
+          <p class="tagline">Software Engineer • Full Stack • Problem Solver</p>
+          <h1>Hi, I’m <span>Kruthik Kumar Nitty</span></h1>
+          <p class="hero-subtitle">
+            Software Engineer with strong foundations in Python, C/C++,
+            JavaScript, SQL and full-stack web technologies. I enjoy building
+            scalable, user-centric systems with clean architecture and attention
+            to detail.
+          </p>
+          <div class="hero-actions">
+            <button class="btn primary" onclick="handleResumeClick()">
+              Download Resume
+            </button>
+            <a
+              href="https://github.com/KruthikNitty"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn secondary"
+            >
+              Visit GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="assets/profile.jpg"
+            alt="Professional photo of Kruthik Kumar Nitty"
+          />
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            A quick overview of who I am and what I do.
+          </p>
+
+          <div class="about-grid">
+            <div>
+              <p>
+                I am a Software Engineer with a strong focus on building
+                reliable, scalable and user-friendly applications. My core
+                skills are in Python, C++, JavaScript, and full-stack web
+                development, along with solid foundations in OOP, DSA and
+                backend systems.
+              </p>
+              <p>
+                I enjoy solving real-world problems using clean code,
+                well-designed APIs and efficient data structures. I am
+                comfortable working across the stack, from designing databases
+                to building responsive UIs.
+              </p>
+            </div>
+
+            <div class="about-details">
+              <ul>
+                <li><strong>Name:</strong> Kruthik Kumar Nitty</li>
+                <li><strong>Location:</strong> Bengaluru, Karnataka, India</li>
+                <li><strong>Degree:</strong> B.E. in Computer Science</li>
+                <li>
+                  <strong>College:</strong> Atria Institute of Technology
+                  (2021–2025)
+                </li>
+                <li><strong>CGPA:</strong> 8.9 / 10</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Tech Stack & Tools</h2>
+          <p class="section-subtitle">
+            Technologies and tools I use regularly.
+          </p>
+
+          <h3 class="subheading">Programming Languages</h3>
+          <div class="chip-grid">
+            <span class="chip">JavaScript</span>
+            <span class="chip">C++</span>
+            <span class="chip">Python</span>
+          </div>
+
+          <h3 class="subheading">Web Development</h3>
+          <div class="chip-grid">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">React</span>
+          </div>
+
+          <h3 class="subheading">Databases</h3>
+          <div class="chip-grid">
+            <span class="chip">MySQL</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">SQL</span>
+          </div>
+
+          <h3 class="subheading">Tools & Platforms</h3>
+          <div class="chip-grid">
+            <span class="chip">VS Code</span>
+            <span class="chip">Git</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">Replit</span>
+          </div>
+
+          <h3 class="subheading">Core CS Concepts</h3>
+          <div class="chip-grid">
+            <span class="chip">DSA</span>
+            <span class="chip">DBMS</span>
+            <span class="chip">Operating Systems</span>
+            <span class="chip">Computer Networks</span>
+            <span class="chip">OOP</span>
+            <span class="chip">IoT</span>
+          </div>
+
+          <h3 class="subheading">Soft Skills</h3>
+          <div class="chip-grid">
+            <span class="chip">Communication</span>
+            <span class="chip">Teamwork</span>
+            <span class="chip">Problem Solving</span>
+            <span class="chip">Time Management</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            A selection of my projects showcasing backend development,
+            full-stack systems, real-time communication, and database workflows.
+          </p>
+
+          <div class="projects-grid no-image">
+            <article class="project-card">
+              <div class="project-content">
+                <h3>Job Portal Application (MERN)</h3>
+                <ul class="project-points">
+                  <li>
+                    Implemented role-based access control for job seekers &
+                    employers.
+                  </li>
+                  <li>
+                    Secure JWT authentication with cookie-based session
+                    handling.
+                  </li>
+                  <li>
+                    Real-time status updates & email notifications via
+                    Nodemailer.
+                  </li>
+                </ul>
+                <p class="project-tech">
+                  <strong>Tech Used:</strong> React, Node.js, Express, MongoDB,
+                  JWT, Cloudinary
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/KruthikNitty/Job_Zeal"
+                    target="_blank"
+                    class="btn secondary small"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-content">
+                <h3>Virtual Classroom Platform</h3>
+                <ul class="project-points">
+                  <li>
+                    Live video, chat & screen-sharing using WebRTC and
+                    Socket.IO.
+                  </li>
+                  <li>
+                    Collaborative whiteboard synced in real-time using Canvas
+                    API.
+                  </li>
+                  <li>
+                    AI-driven engagement analytics based on user activity.
+                  </li>
+                </ul>
+                <p class="project-tech">
+                  <strong>Tech Used:</strong> React, Node.js, Socket.IO, WebRTC
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/KruthikNitty/virtual-classroom"
+                    target="_blank"
+                    class="btn secondary small"
+                    >GitHub</a
+                  >
+                  <a
+                    href="https://virtual-classroom-five-pink.vercel.app/"
+                    target="_blank"
+                    class="btn ghost small"
+                    >Live Demo</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-content">
+                <h3>Apartment Management System</h3>
+                <ul class="project-points">
+                  <li>
+                    Developed modules for rent, tenant profiles & maintenance
+                    requests.
+                  </li>
+                  <li>
+                    Online payment gateway integration for seamless
+                    transactions.
+                  </li>
+                  <li>Designed SQL schemas for automated report generation.</li>
+                </ul>
+                <p class="project-tech">
+                  <strong>Tech Used:</strong> React, Node.js, Express, MySQL
+                </p>
+                <div class="project-links"></div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-content">
+                <h3>Heart Disease Prediction (ML)</h3>
+                <ul class="project-points">
+                  <li>
+                    Predicted heart disease risks using clinical health
+                    features.
+                  </li>
+                  <li>
+                    Built user input pipeline for real-time prediction results.
+                  </li>
+                  <li>
+                    Trained ML models using Scikit-learn for classification.
+                  </li>
+                </ul>
+                <p class="project-tech">
+                  <strong>Tech Used:</strong> Python, Pandas, Scikit-learn
+                </p>
+                <div class="project-links"></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="github" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">GitHub Stats & Collaboration</h2>
+          <p class="section-subtitle">
+            Overview of my open-source contributions and activity.
+          </p>
+
+          <div class="github-grid">
+            <div class="github-stats">
+              <img
+                src="https://github-readme-stats-git-masterorgs-github-readme-stats-team.vercel.app/api?username=KruthikNitty&show_icons=true&theme=tokyonight&hide_border=true"
+                alt="GitHub Stats"
+              />
+
+              <img
+                src="https://github-readme-streak-stats.herokuapp.com?user=KruthikNitty&theme=tokyonight&hide_border=true"
+                alt="GitHub Streak Stats"
+              />
+            </div>
+
+            <div class="github-calendar">
+              <div class="calendar-loading">
+                Loading GitHub Contribution Calendar…
+              </div>
+              <div class="calendar" id="github-calendar"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Feel free to reach out for opportunities, collaborations or
+            questions.
+          </p>
+
+          <div class="contact-grid">
+            <div>
+              <h3 class="subheading">Contact Details</h3>
+              <ul class="contact-list">
+                <li>
+                  <strong>Phone:</strong>
+                  <a href="tel:+919019874857">+91 90198 74857</a>
+                </li>
+                <li>
+                  <strong>Email:</strong>
+                  <a href="mailto:kruthiknitty1437@gmail.com"
+                    >kruthiknitty1437@gmail.com</a
+                  >
+                </li>
+                <li><strong>Location:</strong> Bengaluru, Karnataka, India</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="subheading">Social Links</h3>
+              <ul class="contact-list">
+                <li>
+                  <strong>GitHub:</strong>
+                  <a
+                    href="https://github.com/KruthikNitty"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >github.com/KruthikNitty</a
+                  >
+                </li>
+                <li>
+                  <strong>LinkedIn:</strong>
+                  <a
+                    href="https://www.linkedin.com/in/kruthik-nitty/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >linkedin.com/in/kruthiknitty</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="resume-section" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Resume</h2>
+          <p class="section-subtitle">
+            Download my latest resume or view it online.
+          </p>
+
+          <div class="resume-actions">
+            <button class="btn primary" onclick="handleResumeClick()">
+              Download Resume (PDF)
+            </button>
+            <a
+              id="resume-drive-link"
+              href="https://drive.google.com/file/d/1pTU3OEUQdtqT1pJEzzPBFoqEcKrwBfZg/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn secondary"
+            >
+              View on Google Drive
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>
+          © <span id="year"></span> Kruthik Kumar Nitty. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/github-calendar@latest/dist/github-calendar.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
